@@ -132,11 +132,11 @@ reconnect_attempts=3
 reconnect_interval=5
 ```
 其中：
-regist_conninfo 为ADB新增参数，需要指定为集群的coordinator地址。因为在ADB中datanode为read only，所以需要通过coordinator来建表、更新数据等操作。
-promote_command为备节点提升为主节点的命令，在ADB中，需要连接adbmanager执行failover操作。
-master_response_timeout 指定了master节点超时给定时间(秒)后进行重连操作。
-reconnect_attempts指定了重接次数。
-reconnect_interval 指定了每次重连间隔时间(秒)
+regist_conninfo 为ADB新增参数，需要指定为集群的coordinator地址。因为在ADB中datanode为read only，所以需要通过coordinator来建表、更新数据等操作。    
+promote_command为备节点提升为主节点的命令，在ADB中，需要连接adbmanager执行failover操作。    
+master_response_timeout 指定了master节点超时给定时间(秒)后进行重连操作。    
+reconnect_attempts指定了重接次数。    
+reconnect_interval 指定了每次重连间隔时间(秒)    
 node 参数在一个group_name 中需要保证唯一。
 ####  注册节点
 通过配置文件将节点注册到数据库中：
@@ -308,12 +308,12 @@ WARNING:  standby node maybe get invalid data!!!
 ### 多个主机上启动repmgrd
 每次重启adb或者发生切换后，都需要根据当前的节点分布情况重新注册repmgr信息。
 这里用到几个脚本：
-repmgr_register.sh  #从adbmgr中读取节点信息并注册
-repmgrd_list.sh  #列出当前主机上的repmgrd进程
-repmgrd_stop.sh  #停止当前主机上的repmgrd进程
-repmgrd_start.sh  #启动当前主机上的repmgrd进程
-注册只需要在一个主机上执行即可，但是启动repmgrd进程需要在各个主机上执行。
-为了方便操作，采用ssh的方式在一个主机上分发命令到8台主机。
+repmgr_register.sh  #从adbmgr中读取节点信息并注册    
+repmgrd_list.sh  #列出当前主机上的repmgrd进程    
+repmgrd_stop.sh  #停止当前主机上的repmgrd进程    
+repmgrd_start.sh  #启动当前主机上的repmgrd进程    
+注册只需要在一个主机上执行即可，但是启动repmgrd进程需要在各个主机上执行。    
+为了方便操作，采用ssh的方式在一个主机上分发命令到8台主机。    
 一个完整的repmgr注册到repmgrd进程启动流程如下：
 查看各个主机上的repmgrd进程：
 ```
