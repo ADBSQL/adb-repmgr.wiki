@@ -1,4 +1,4 @@
-repmgr_register.sh 脚本代码如下:
+repmgrd_list.sh 脚本代码如下:
 ``` shell
 #!/bin/bash
 
