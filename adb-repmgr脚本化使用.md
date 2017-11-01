@@ -1,0 +1,1 @@
+adb-repmgr脚本化使用
