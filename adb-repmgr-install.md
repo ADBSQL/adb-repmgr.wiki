@@ -36,7 +36,9 @@ repmgr是二象限公司(2ndQuadrant)开发一款开源工具，用来监控Post
 源码地址：[adb-repmgr](https://github.com/ADBSQL/adb-repmgr)
 ### 源码安装
 #### 进入源码目录
+```
 cd adb-repmgr
+```
 #### 使用adb编译环境安装:
 ```
 make USE_PGXS=1 install
@@ -268,7 +270,9 @@ WARNING:  standby node maybe get invalid data!!!
 [2017-05-26 18:33:24] [ERROR] It seems this server was promoted manually (not by repmgr) so you might by in the presence of a split-brain.
 [2017-05-26 18:33:24] [ERROR] Check your cluster and manually fix any anomaly.
 [2017-05-26 18:33:24] [INFO] repmgrd terminating...
+```
 在第二个从节点(203)的repmgrd的日志中，会观察到follow to new master(202)的操作：
+```
 [2017-05-26 18:32:20] [DEBUG] best candidate node id is 2, local node id is 3
 
 [2017-05-26 18:33:20] [INFO] retrieving node list for cluster 'adb_sh2.2'
