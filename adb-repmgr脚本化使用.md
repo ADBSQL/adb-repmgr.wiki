@@ -29,4 +29,4 @@ repmgrd_stop.sh
 repmgr_restart.sh     
 调用上述脚本，重启注册节点信息并启动repmgrd进程。
 
-**脚本的具体代码请查看对应的page。**
+**脚本的具体代码请查看对应的page。在使用之前，请确保看懂代码！**
