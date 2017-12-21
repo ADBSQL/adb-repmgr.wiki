@@ -1,4 +1,4 @@
-repmgr_register.sh 脚本代码如下，在具体的环境中，请将mgrhost、mgrport、coordport的定义进行修改。
+repmgr_register.sh 脚本代码如下，在具体的环境中，请将mgrhost、mgrport、coordport、conf_dir的定义进行修改。
 ```shell
 #!/bin/bash
 
