@@ -1,4 +1,6 @@
 repmgr_register.sh 脚本代码如下，在具体的环境中，请将mgrhost、mgrport、coordport、conf_dir的定义进行修改。
+脚本运行前提：各个节点都处于running状态
+执行脚本： sh repmgr_register.sh
 ```shell
 #!/bin/bash
 
