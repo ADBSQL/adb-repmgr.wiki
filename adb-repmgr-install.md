@@ -34,6 +34,7 @@ repmgr是二象限公司(2ndQuadrant)开发一款开源工具，用来监控Post
 ## 	安装配置
 ### 获取源码
 源码地址：[adb-repmgr](https://github.com/ADBSQL/adb-repmgr)
+git clone https://github.com/ADBSQL/adb-repmgr
 ### 源码安装
 #### 进入源码目录
 ```
@@ -41,6 +42,7 @@ cd adb-repmgr
 ```
 #### 使用adb编译环境安装:
 ```
+make USE_PGXS=1 clean
 make USE_PGXS=1 install
 ```
 查看是否安装成功
